@@ -1,0 +1,56 @@
+#EXTM3U
+
+# ===== UNITED KINGDOM =====
+# (UK public streams; main Freeview channels like BBC One/ITV/Ch4/Ch5 don't have free legal HLS. These will still give you UK news/music in the UK group.)
+#EXTINF:-1 tvg-id="SkyNews.uk" group-title="United Kingdom", Sky News (HD)
+https://iptv-org.github.io/iptv/channel/skynews.m3u8
+#EXTINF:-1 tvg-id="GBNews.uk" group-title="United Kingdom", GB News (HD)
+https://iptv-org.github.io/iptv/channel/gbnews.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk" group-title="United Kingdom", BBC News (HD)
+https://iptv-org.github.io/iptv/channel/bbcnews.m3u8
+
+# ===== UNITED STATES =====
+#EXTINF:-1 tvg-id="ABCNews.us" group-title="United States", ABC News Live (HD)
+https://iptv-org.github.io/iptv/channel/abcnewsus.m3u8
+#EXTINF:-1 tvg-id="CBSNews.us" group-title="United States", CBS News (HD)
+https://iptv-org.github.io/iptv/channel/cbsnewsus.m3u8
+#EXTINF:-1 tvg-id="NBCNewsNow.us" group-title="United States", NBC News Now (HD)
+https://iptv-org.github.io/iptv/channel/nbcnewsnowus.m3u8
+#EXTINF:-1 tvg-id="Bloomberg.us" group-title="United States", Bloomberg TV (HD)
+https://iptv-org.github.io/iptv/channel/bloombergtvus.m3u8
+
+# ===== SPORTS =====
+#EXTINF:-1 group-title="Sports", Red Bull TV (HD)
+https://iptv-org.github.io/iptv/channel/redbulltv.m3u8
+#EXTINF:-1 group-title="Sports", EDGEsport (HD)
+https://iptv-org.github.io/iptv/channel/edgesport.m3u8
+
+# ===== MOVIES =====
+#EXTINF:-1 group-title="Movies", FilmRise Movies (HD)
+https://iptv-org.github.io/iptv/channel/filmrise.m3u8
+#EXTINF:-1 group-title="Movies", Pluto TV Movies
+https://iptv-org.github.io/iptv/channel/plutotvmovies.m3u8
+#EXTINF:-1 group-title="Movies", The Archive
+https://iptv-org.github.io/iptv/channel/thearchive.m3u8
+
+# ===== NEWS =====
+#EXTINF:-1 group-title="News", BBC News (HD)
+https://iptv-org.github.io/iptv/channel/bbcnews.m3u8
+#EXTINF:-1 group-title="News", Sky News (HD)
+https://iptv-org.github.io/iptv/channel/skynews.m3u8
+#EXTINF:-1 group-title="News", CNN International
+https://iptv-org.github.io/iptv/channel/cnninternational.m3u8
+#EXTINF:-1 group-title="News", Al Jazeera English
+https://iptv-org.github.io/iptv/channel/aljazeeraenglish.m3u8
+#EXTINF:-1 group-title="News", Bloomberg TV (HD)
+https://iptv-org.github.io/iptv/channel/bloombergtvus.m3u8
+
+# ===== MUSIC =====
+#EXTINF:-1 group-title="Music", 4Music
+https://iptv-org.github.io/iptv/channel/4music.m3u8
+#EXTINF:-1 group-title="Music", MTV Live (HD)
+https://iptv-org.github.io/iptv/channel/mtvlive.m3u8
+#EXTINF:-1 group-title="Music", Vevo Pop (HD)
+https://iptv-org.github.io/iptv/channel/vevopop.m3u8
+#EXTINF:-1 group-title="Music", Stingray Hit List (HD)
+https://iptv-org.github.io/iptv/channel/stingrayhitlist.m3u8
